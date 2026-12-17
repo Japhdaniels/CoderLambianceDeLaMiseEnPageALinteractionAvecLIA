@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Atelier Cerise</title>
+    <meta name="claude:search"
+        content="Galerie de trois cartes produit pour un torréfacteur de café en petits lots. Chaque carte montre l'origine, l'altitude, les notes de dégustation, le niveau de torréfaction et le prix, avec un effet de survol, un bouton pour ajouter au panier et un apparition progressive. Un bouton bascule entre thème clair et sombre. Aussi appelée vitrine produit, boutique de café, product gallery.">
+    <meta name="claude:viewport-fit-sides" content="cover">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrap">
+        <header class="bar">
+            <div class="brand">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="9" cy="15" r="6.2" fill="var(--accent)" />
+                    <path d="M12.5 9.5C13 6.5 15.2 4.2 19 3.5c.2 3.6-1.6 6-4.6 6.9" fill="none" stroke="currentColor"
+                        stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+                Atelier Cerise
+            </div>
+            <div class="tools">
+                <div class="cart" aria-live="polite">Panier <b id="count">0</b></div>
+                <button class="toggle" id="toggle" type="button" data-mode="light" aria-label="Passer en thème sombre">
+                    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4" />
+                        <path
+                            d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+                    </svg>
+                    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" />
+                    </svg>
+                    <span id="toggle-label">Clair</span>
+                </button>
+            </div>
+        </header>
+
+        <section class="intro">
+            <h1>Trois cafés de saison</h1>
+            <p>Torréfiés en petits lots de 12 kg, emballés le jour même et expédiés dans la semaine.</p>
+        </section>
+
+        <main class="grid">
+            <article class="card" style="--i:0">
+                <div class="media" style="--c: var(--p1)">
+                    <svg viewBox="0 0 400 260" aria-hidden="true">
+                        <ellipse cx="250" cy="140" rx="30" ry="20" />
+                        <ellipse cx="250" cy="140" rx="64" ry="44" />
+                        <ellipse cx="248" cy="140" rx="100" ry="70" />
+                        <ellipse cx="244" cy="141" rx="140" ry="98" />
+                        <ellipse cx="240" cy="142" rx="184" ry="128" />
+                        <ellipse cx="236" cy="143" rx="232" ry="160" />
+                    </svg>
+                    <span class="tag">Lavé</span>
+                    <div class="alt"><strong>1&#8239;900</strong><span>m</span></div>
+                </div>
+                <div class="body">
+                    <div class="origin">Éthiopie · Gedeo</div>
+                    <h2>Yirgacheffe Kochere</h2>
+                    <ul class="notes">
+                        <li>Jasmin</li>
+                        <li>Bergamote</li>
+                        <li>Pêche blanche</li>
+                    </ul>
+                    <div class="roast"><span class="pips" aria-hidden="true"><i class="on"></i><i
+                                class="on"></i><i></i><i></i><i></i></span>Torréfaction claire</div>
+                    <div class="foot">
+                        <div class="price"><strong>15000&nbsp;fr</strong><span>250&nbsp;g</span></div>
+                        <button class="add" type="button" aria-pressed="false" data-name="Yirgacheffe Kochere"><span
+                                class="lbl">Ajouter</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M3 8h10M9 4l4 4-4 4" />
+                            </svg></button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" style="--i:1">
+                <div class="media" style="--c: var(--p2)">
+                    <svg viewBox="0 0 400 260" aria-hidden="true">
+                        <ellipse cx="150" cy="120" rx="26" ry="24" />
+                        <ellipse cx="152" cy="122" rx="58" ry="50" />
+                        <ellipse cx="156" cy="124" rx="96" ry="76" />
+                        <ellipse cx="162" cy="128" rx="138" ry="104" />
+                        <ellipse cx="168" cy="132" rx="182" ry="134" />
+                        <ellipse cx="176" cy="136" rx="232" ry="168" />
+                    </svg>
+                    <span class="tag">Lavé</span>
+                    <div class="alt"><strong>1&#8239;750</strong><span>m</span></div>
+                </div>
+                <div class="body">
+                    <div class="origin">Colombie · Huila</div>
+                    <h2>Pitalito Caturra</h2>
+                    <ul class="notes">
+                        <li>Caramel</li>
+                        <li>Cacao</li>
+                        <li>Pomme rouge</li>
+                    </ul>
+                    <div class="roast"><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i
+                                class="on"></i><i></i><i></i></span>Torréfaction moyenne</div>
+                    <div class="foot">
+                        <div class="price"><strong>12000&nbsp;fr</strong><span>250&nbsp;g</span></div>
+                        <button class="add" type="button" aria-pressed="false" data-name="Pitalito Caturra"><span
+                                class="lbl">Ajouter</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M3 8h10M9 4l4 4-4 4" />
+                            </svg></button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" style="--i:2">
+                <div class="media" style="--c: var(--p3)">
+                    <svg viewBox="0 0 400 260" aria-hidden="true">
+                        <ellipse cx="300" cy="110" rx="40" ry="16" />
+                        <ellipse cx="294" cy="116" rx="90" ry="38" />
+                        <ellipse cx="286" cy="124" rx="146" ry="64" />
+                        <ellipse cx="276" cy="132" rx="200" ry="92" />
+                        <ellipse cx="266" cy="140" rx="258" ry="124" />
+                        <ellipse cx="256" cy="148" rx="320" ry="160" />
+                    </svg>
+                    <span class="tag">Naturel</span>
+                    <div class="alt"><strong>1&#8239;100</strong><span>m</span></div>
+                </div>
+                <div class="body">
+                    <div class="origin">Brésil · Cerrado Mineiro</div>
+                    <h2>Patrocínio Mundo Novo</h2>
+                    <ul class="notes">
+                        <li>Noisette</li>
+                        <li>Chocolat au lait</li>
+                        <li>Amande grillée</li>
+                    </ul>
+                    <div class="roast"><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i
+                                class="on"></i><i class="on"></i><i></i></span>Moyenne foncée</div>
+                    <div class="foot">
+                        <div class="price"><strong>10000&nbsp;fr</strong><span>250&nbsp;g</span></div>
+                        <button class="add" type="button" aria-pressed="false" data-name="Patrocínio Mundo Novo"><span
+                                class="lbl">Ajouter</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M3 8h10M9 4l4 4-4 4" />
+                            </svg></button>
+                    </div>
+                </div>
+            </article>
+        </main>
+
+        <p class="legal">Prix TTC. Torréfaction à la commande, mouture entière ou filtre sur demande.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
